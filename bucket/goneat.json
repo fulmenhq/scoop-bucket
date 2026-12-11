@@ -1,17 +1,17 @@
 {
-  "version": "0.6.11",
+  "version": "0.6.12",
   "description": "One CLI to orchestrate code quality across your polyglot codebase",
   "homepage": "https://github.com/fulmenhq/goneat",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fulmenhq/goneat/releases/download/v0.6.11/goneat_v0.6.11_windows_amd64.zip",
-      "hash": "4f9a948cda3cc76128de4c05001fbd41d42b0602b019c22e37643769a4d8f86c",
+      "url": "https://github.com/fulmenhq/goneat/releases/download/v0.6.12/goneat_v0.6.12_windows_amd64.zip",
+      "hash": "6fb5a80ab7bf0381d42f1f825413d0c774ac474e9f699fdd9aad172011a94f1a",
       "bin": "goneat.exe"
     },
     "arm64": {
-      "url": "https://github.com/fulmenhq/goneat/releases/download/v0.6.11/goneat_v0.6.11_windows_arm64.zip",
-      "hash": "993d82d5e17d465a202ae425ee964387e7e0aa75181f0d2ad4532fdc0f6cad9b",
+      "url": "https://github.com/fulmenhq/goneat/releases/download/v0.6.12/goneat_v0.6.12_windows_arm64.zip",
+      "hash": "6871dc032ff5fc2643288ad107c1045f340c9bb9c89632946d53beae3f94457f",
       "bin": "goneat.exe"
     }
   },
